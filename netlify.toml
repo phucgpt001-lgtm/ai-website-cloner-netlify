@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "24"
+  NPM_FLAGS = "--legacy-peer-deps"
+
+# Next.js is detected automatically by Netlify and deployed with the Netlify Next.js/OpenNext runtime.
+# Keep the publish directory as .next for SSR/API routes. Do not use output: "standalone" on Netlify.

@@ -1,0 +1,16 @@
+Bản này đã được chuẩn bị để deploy lên Netlify:
+
+- Đã thêm netlify.toml
+- Đã đặt Node version 24 cho Netlify
+- Đã bỏ output: "standalone" khỏi next.config.ts để tránh lỗi 404/runtime trên Netlify
+- Đã thêm .env.example
+- Đã thêm README_DEPLOY_NETLIFY_VI.md
+
+Cách dùng:
+1. Giải nén file zip này.
+2. Push toàn bộ thư mục lên GitHub.
+3. Import repo trên Netlify.
+4. Deploy.
+
+Build command: npm run build
+Publish directory: .next
